@@ -5,7 +5,16 @@
 使用 Python 编写的某学校图书馆座位自动预约脚本。
 通过 Playwright 自动操作网页，登录系统、识别验证码、进入指定房间，并尝试寻找指定时间段可用的座位进行预约。
 
-## 功能
+## Release Notes
+
+### Alphav3.0
+- 新增 Windows 安装程序
+- OCR 模块改为可选安装
+- 自动检测 Edge / Chrome 浏览器
+- GUI 稳定性提升
+- 自动创建 Python venv 运行环境
+
+## 功能（v1）
 
 1. 自动打开登录页面
 
@@ -28,6 +37,7 @@
 
 ## 安装
 
+### v1安装
 1. 安装 Python 3.9 或更高版本
 2. 安装依赖
 
@@ -40,8 +50,14 @@ pip install -r requirements.txt
 ```bash
 playwright install
 ```
+### Windows 安装
 
-## 运行
+1. 下载 Release 中的 `LibrarySeatInstaller.exe`
+2. 双击安装
+3. 选择是否安装 OCR 模块
+4. 安装完成后桌面会出现启动图标
+
+## 运行（v1）
 
 ```bash
 python v1.py
