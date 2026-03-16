@@ -23,8 +23,8 @@
 
 项目依赖以下 Python 库：
 
-- playwright
-- ddddocr
+1. playwright
+2. ddddocr
 
 ## 安装
 
@@ -50,7 +50,7 @@ python v1.py
 ## 文件结构
 
 ```
-v1.py              主脚本
+library-seat-v1.py              主脚本
 requirements.txt   Python依赖
 README.md          项目说明
 ```
